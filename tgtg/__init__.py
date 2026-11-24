@@ -34,9 +34,11 @@ DATADOME_SDK_URL = "https://api-sdk.datadome.co/sdk/"
 
 DEFAULT_APK_VERSION = "24.11.0"
 USER_AGENTS = [
-    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 9; Nexus 5 Build/M4B30Z)",
-    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 10; SM-G935F Build/NRD90M)",
-    "TGTG/{} Dalvik/2.1.0 (Linux; Android 12; SM-G920V Build/MMB29K)",
+    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 14; Pixel 7 Pro Build/UQ1A.240105.004)",
+    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 16; 24090RA29G Build/BP2A.250605.031.A3)",
+    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 14; SM-S928B Build/S928BXXS3AXFC)",
+    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 15; SM-S931B Build/S931BXXU1AYB4)",
+    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 15; SM-A566B Build/A566BXXU3AYDK)",
 ]
 DEFAULT_ACCESS_TOKEN_LIFETIME = 3600 * 4  # 4 hours
 MAX_POLLING_TRIES = 24  # 24 * POLLING_WAIT_TIME = 2 minutes
