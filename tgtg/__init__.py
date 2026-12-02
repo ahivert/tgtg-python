@@ -44,6 +44,11 @@ USER_AGENTS = [
     "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 14; A065 Build/UKQ1.231004.002)",
     # Sony Xperia 1 V (Android 14)
     "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 14; XQ-DQ54 Build/64.2.A.2.136)",
+    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 14; Pixel 7 Pro Build/UQ1A.240105.004)",
+    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 16; 24090RA29G Build/BP2A.250605.031.A3)",
+    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 14; SM-S928B Build/S928BXXS3AXFC)",
+    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 15; SM-S931B Build/S931BXXU1AYB4)",
+    "TGTG/{} Dalvik/2.1.0 (Linux; U; Android 15; SM-A566B Build/A566BXXU3AYDK)",
 ]
 DEFAULT_ACCESS_TOKEN_LIFETIME = 3600 * 4  # 4 hours
 MAX_POLLING_TRIES = 24  # 24 * POLLING_WAIT_TIME = 2 minutes
