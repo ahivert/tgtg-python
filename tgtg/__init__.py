@@ -210,11 +210,11 @@ class TgtgClient:
         return response
 
     def _refresh_token(self):
-        if (
-            self.last_time_token_refreshed
-            and (datetime.datetime.now() - self.last_time_token_refreshed).seconds <= self.access_token_lifetime
-        ):
-            return
+        if self.last_time_token_refreshed:
+            # total_seconds() counts whole days; a negative age means the clock moved back, so refresh
+            token_age = int((datetime.datetime.now() - self.last_time_token_refreshed).total_seconds())
+            if 0 <= token_age <= self.access_token_lifetime:
+                return
 
         response = self._post(
             self._get_url(REFRESH_ENDPOINT),
